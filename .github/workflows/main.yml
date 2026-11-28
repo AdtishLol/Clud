@@ -91,7 +91,8 @@ jobs:
           S91rYZhzZG+Jc+lKzjGjUT7CkT+cMfcLfFwsKxbpwEjNeSKyaRJq51QEEoCyOHAHwtjqbux3anpva2QNnI4x1zf0lr7hTuK2bun7+Bxk+NjBxxE91vDxyzTC
           l5peg5fvdvba+qI76CENhU6hBBkoPRawn5nEUtXFxJ7z3s3G9sS9Ne5/u7trQKE286VYaSyS1E8z40rMrDRzM6FqJintQnLPofQVZWnogM35JOpH3sweBCDE
           J1CnnUWjUSAMPfBH40y3SsLA4+44jvwKFcvq1AQlApxuV99uPN8FPr0XyUho4XTSB5JtDaZcqM2iaaKF4jbTJtG1sPWe1dXPQ/dKQP5DjSjxB5Z242djzdXS
-          ILoRiZaISZSJzWHii9ALZloMA8dFX4OwXKVQ9izCLlswQdzBleaGHolaAhI/iUHwhJZEN6lsbupFV1MocwHNMkGZPxG2dnwtEqh8+vvfB0IbuykQcO0Gvqel          8QKNmwmi3y/U0zk6/fDh+Oji3ekHKHU2TbM3Ir3S6tqF6wcpWC5RyX/8bz4en707/kCtfCbDm2rnIoF5rm03trcL2e8RO0p8D+coTXmd+QKK49y/1aLhMABt
+          ILoRiZaISZSJzWHii9ALZloMA8dFX4OwXKVQ9izCLlswQdzBleaGHolaAhI/iUHwhJZEN6lsbupFV1MocwHNMkGZPxG2dnwtEqh8+vvfB0IbuykQcO0Gvqel
+                    8QKNmwmi3y/U0zk6/fDh+Oji3ekHKHU2TbM3Ir3S6tqF6wcpWC5RyX/8bz4en707/kCtfCbDm2rnIoF5rm03trcL2e8RO0p8D+coTXmd+QKK49y/1aLhMABt
           wkoXlCtooSgEtdMXaQbvp/BpggyBGRaC9rF0yWh4ajRhInw8OfxBNxeq7gvgWz+6Ja2U+r8Xmj8BiQXFNoDyGQqBl9KooziwelaKHesmtmPV21D10dnx4cVx
           ofIfUA4lU0nPD92JH/ignlHaqFqXbRP8dTNtKARIVeCzeqYGlqUbO0j98RkggMOTd/8W27nPuDACZSOkLgK+Xxwf/Vp7IwYwoNqJC9oHJhkyXmOjqKlxAV13
           lUUxTiDtMI61X0/7IOzwkIIxGYyJ1GEUeGTQzslcUxrAlAxEP0X7M9N8rNRPNZy2KQxzFILRAjb6gVT30RSLpIiMNB9bRRPl2dqHSHOnWTQBPTfQ+mDJpjF+
@@ -190,7 +191,8 @@ jobs:
           0qKRYFOwSmtfy1vyMtYJD+a6aJXxP1dVodKSC2+lzIPKZZxY/s5jDe7qG5QTWF8ijS7ruY80EAXG2LfhecI3VkpQr5tFd+D0gkcUyqHcU1BItFMFXOQ7HDza
           kQ3PC10o3x2w2m+ueJ9hzCP0Doz9V5otfF/nFGS40FjnibRHSSIIRKFGtWtTehsKRAjnBJkmskVawlGkBE21Ur7/RJKePkm5DxrAyyIsW6im+XepW50W0odj
           vhPoM1POHpez0rAhq90PXgMWGIBx2vqXF3zI/nY/2Pn29fP93eev3xgPmrrQrc8YF2hjyJ6ZyNKmLVTI7u6Xj0yoOhydi0VazMPxjltLqqIyspa3NYIiYNNy
-          XRQhLuqgrf6pa2X+SBuA9BTEhWzGiCtt2zRbwm3v06MRzeM6hUDMXhHPFj0z2QQ2b4z8M20XwbyoABb25NmEi0za918mEN9jxFxfEVAAJ52V/gxjCJZZFU5H          LZEMtv6neu5sFfpIn0ZVOpP6l4nIjTQjbUSeyWykM7xWUEHO12wwgG0p/dkrrp/ZdHQenvPBgGSls8bPM9R/zh0KWrNWfQkl6581/PQN48XPGJcd4yp98fsS
+          XRQhLuqgrf6pa2X+SBuA9BTEhWzGiCtt2zRbwm3v06MRzeM6hUDMXhHPFj0z2QQ2b4z8M20XwbyoABb25NmEi0za918mEN9jxFxfEVAAJ52V/gxjCJZZFU5H
+                    LZEMtv6neu5sFfpIn0ZVOpP6l4nIjTQjbUSeyWykM7xWUEHO12wwgG0p/dkrrp/ZdHQenvPBgGSls8bPM9R/zh0KWrNWfQkl6581/PQN48XPGJcd4yp98fsS
           RF/Cz3T7VsiMbbf08sj4sR1A7MtBNwGWY77dOlZzxOr7FIYxh0Nwnl7hR2UKL8gYqc2QJDb6oSQ7Mwhv1qdlQIPKYGRnqMtGg6rNdptl8MyoEMxiY04nwyxL
           PhEG+cZyziGbVTQzKl1GO2OG8khllGVHlAyyHoQR69sgQebuHMkKdXmoyz8WKltKgC9ADPJwY0G17IALJ3L18heIrQqHCXYHebBkPHIClzfj7baXEyBrKXrH
           ZwwzEYw7ZP7vdV289nNndciZVm6CIGiErQedGa6v7EQtW0uKV9QhEkjxGuyAXDxstBUW4TbATKc87uWGRTrE37HZkE/HoAqPD8+JsydJroIaFFVo6tRvAnTa
@@ -259,7 +261,8 @@ jobs:
           2SBVU9v3PQ7tMa0DMDxlMI1BavYlIiGG0ADi4CuIdV3TdbZz8qahE77mgtI4s3dkYe0DHjYQdPTJenJFyeCyHE7UfE0cRnZ5eUTFrDeGqhtQJYgpS9gYrE6O
           W63WOyj0AhgQJdULRTvlk6Jnwk+iZ8q8mMvQAtJIzvVJK2UO3ey8dbnBxi/97nsy7BDGnJG0E2AdyYmB/p714hCFif8QQ55KAqW07TnWDt6sQIB65gjZj6Ue
           UhZJGKhiht3IhK6hgsvuVPeFNIKuBHp+G2eLWzljRDHU9Pd42wbr2clsa8oNF35pVbQLYZyhGyAyif3iIqRgnrIxCiPSt7ej/DSVtko4PPVV7hY5Fbl3cQOn
-          5nao7wief1kU3f0mU8vBvLwBRqHKVC9VLkoiG90+VLb9K2opo+aNJLdbRK23co2aXj1cgnuMF1VXEbDHG9uDf847U1rrC1OJet/1cROKaSaYw3wCyV+S8iic          08nAJNMzWhNFHDvqjHq+lS7m9y8SkXCukBfbuzerZXNFAlBqDvgzGqeQdlh8UFMYInYo5xfP9R+9deO3PiT8v+b8oPZSg56uXpy7gG2gqV+qjiZF2bRntsiI
+          5nao7wief1kU3f0mU8vBvLwBRqHKVC9VLkoiG90+VLb9K2opo+aNJLdbRK23co2aXj1cgnuMF1VXEbDHG9uDf847U1rrC1OJet/1cROKaSaYw3wCyV+S8iic
+                    08nAJNMzWhNFHDvqjHq+lS7m9y8SkXCukBfbuzerZXNFAlBqDvgzGqeQdlh8UFMYInYo5xfP9R+9deO3PiT8v+b8oPZSg56uXpy7gG2gqV+qjiZF2bRntsiI
           EQWuxKXyQQYMJr5Pbin07BCwAlzulg9YBUPIECxmTL2kfSbQMKfJk44iGwACtRtEd2DeoMSpSmm7qtaKekRW6/SEJ3Zv8mPCEInUmAgVyd9iKiaZdIiEgzRi
           4M0WDcORQW520KRKtmMwsjoZWj6zevszdjh9U7IGSBVNnKh7VKVNNl3trQj+AXj8f5P3siRHU221J7S6iZrVsu4/KfLpZgj/SZTXE4AjkyfTdXdZDcVm8A2f
           o4Ew1gUkgL2kO+mYtQmCnBRMho8xnwuNvzAG5QerpDa+2KBK3lmB3YnGZyPyuOxIQf6XqbwpuOEpWzFrd+z3UEa2RiM8huoOwVkPWApBHJfGC8COQo8lF6eN
@@ -331,4 +334,4 @@ jobs:
           if (Test-Path $ts) { & $ts logout }
           Unregister-ScheduledTask -TaskName TechDecodeWelcome -Confirm:$false -ErrorAction SilentlyContinue
           Write-Host 'Session ended. The hosted runner and its files are temporary.'
-          exit 1
+          exit 0
