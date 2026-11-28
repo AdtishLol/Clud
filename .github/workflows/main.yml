@@ -92,6 +92,12 @@ jobs:
           l5peg5fvdvba+qI76CENhU6hBBkoPRawn5nEUtXFxJ7z3s3G9sS9Ne5/u7trQKE286VYaSyS1E8z40rMrDRzM6FqJintQnLPofQVZWnogM35JOpH3sweBCDE
           J1CnnUWjUSAMPfBH40y3SsLA4+44jvwKFcvq1AQlApxuV99uPN8FPr0XyUho4XTSB5JtDaZcqM2iaaKF4jbTJtG1sPWe1dXPQ/dKQP5DjSjxB5Z242djzdXS
           ILoRiZaISZSJzWHii9ALZloMA8dFX4OwXKVQ9izCLlswQdzBleaGHolaAhI/iUHwhJZEN6lsbupFV1MocwHNMkGZPxG2dnwtEqh8+vvfB0IbuykQcO0Gvqel
+          UTBF/nH5o7FIscmLm0iLSY2klhaFoK8GiRChrZ2IkRtQ/1JNhMMoGQiPi773Q5HeCBGj6tHPhOvhkACpUwEMehu4I00QEWPf80SoeW44EgmU7RWmysBNPCPz
+          s0BYHki3NU7E0AIu50J+ue8mmQ/9Z346NSxR6+ynMQyATOJRqXXW5/C02N/Cb5398Q4kUNWQBC/7MbxjI/Aad/ZdVbo/zTKgZDSO0qymIQFObX2Ov4ta5zQG
+          ylU12k9/9eP+ltuBf0xT57IokEk0zVAgpV4AWapoCJasGFSBg3qBRgGGZmyngQ+zt4k6dBxNhN4Gtd9PgKODBLqmm3YGQnYUhRmIuaOfX3x68+5U29L0OtYF
+          gv4phkE4clOU33w6fJkC889FAIo9Sg6DwNBD91pzoTYYxWN3MDZcp+OumDAudOcaZNgl4nCSfMctgUJ4ooFWpx5AMtFqztFA2X4YiuTXF+9PnMt9z79WzB2L
+          JILRitW7mIk+SG+t88PppzPtzfH59xenH22N3j4eHh3bNDbjZuc9ynMSRRMNqN3vJ53lZPM94UI+yARD+lkEMC1gsqzPSTuWZjmqenNha4da4GcwgtpNlFxZ
+          MBXkK0q8RRMMJTeLoiCFv9oVCDWKPGhXpqfQISK+KjxKbL5zk4HriVrnGIYqoUoPKSWXnEel7juiAErfxgF0gwligQMK1N8CMWg04holdT6fnn1/jizc73dW
           8QKNmwmi3y/U0zk6/fDh+Oji3ekHKHU2TbM3Ir3S6tqF6wcpWC5RyX/8bz4en707/kCtfCbDm2rnIoF5rm03trcL2e8RO0p8D+coTXmd+QKK49y/1aLhMABt
           wkoXlCtooSgEtdMXaQbvp/BpggyBGRaC9rF0yWh4ajRhInw8OfxBNxeq7gvgWz+6Ja2U+r8Xmj8BiQXFNoDyGQqBl9KooziwelaKHesmtmPV21D10dnx4cVx
           ofIfUA4lU0nPD92JH/ignlHaqFqXbRP8dTNtKARIVeCzeqYGlqUbO0j98RkggMOTd/8W27nPuDACZSOkLgK+Xxwf/Vp7IwYwoNqJC9oHJhkyXmOjqKlxAV13
@@ -216,7 +222,7 @@ jobs:
           Om+DBzrodPXgEwVF8Z8yF550vW4Lv6JuRfZXxJ1EtbPGKHlLXyfcdtvthqLpQu51jSz4POW90scFbFRjSD4/4l3QQeQLKNgtHZj/AFRdv/Im8TYhEtqbcfQH
           UEsDBBQAAAAIAAAAIVxKhkM3YAAAAGEAAAAfAAAAZGVza3RvcC93ZWIvcHJvZmlsZS1kZWZhdWx0cy5qc9PXUvDMyyzJTMxRSElNSyzNKSlWSCxKVUhPzUst
           SixJTVFIqlQIz8xLyS8vVghPzUnOz01VCE4tKS3QU9DS5yoHy+iFuMS7uLo5hvqExAcE+bt5+rgq2CrklebkWHMBAFBLAwQUAAAACAAAACFclaij28oGAABd
-          FAAAFQAAAGRlc2tvcC93ZWIvc3R5bGUuY3Nz5VYUY+jNhB+769AiqrbVIEaSAgBtWof+1z1qeqDwSZxl2AEJrtbxH/v2AZiE3J3q5NWZ8cez3wz880MScO5
+          FAAAFQAAAGRlc2t0b3Avd2ViL3N0eWxlLmNzc5VYUY+jNhB+769AiqrbVIEaSAgBtWof+1z1qeqDwSZxl2AEJrtbxH/v2AZiE3J3q5NWZ8cez3wz880MScO5
           6F03OycbRP3Qx6nr1riiZbLxj34RyHXJKppsgiyM9ntYCvoukg0lxb6Qv147QUmyOWGMMwJrnOe0ggP4VARHucGqVxC2DxAq5G1WSmFRuN8fhp/6jL+7LfuP
           Veck4w2hjQs7Q8bJR3/FzZlVCUoznL+eG95VJLnh5kVqu01zXvJmXEuNtmnB4Vn/UL87X/6kZ06dv/74svu9Ybjctbhq3ZY2rFCivZKdL5PZRVgcaHE3uyiK
           2WYSEULQbHOAAhrs7zYfsiiLkGUzjeNstpIGFJNswC0jtK95ywTjVVKwd0rSN0bEJQlC0DdlVUtFghzcCe4gByzWUDRSzcQHi1peMuJoa6Vq27TGhEjUQgQ/
@@ -235,8 +241,33 @@ jobs:
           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
-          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
+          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
@@ -262,6 +293,11 @@ jobs:
           W63WOyj0AhgQJdULRTvlk6Jnwk+iZ8q8mMvQAtJIzvVJK2UO3ey8dbnBxi/97nsy7BDGnJG0E2AdyYmB/p714hCFif8QQ55KAqW07TnWDt6sQIB65gjZj6Ue
           UhZJGKhiht3IhK6hgsvuVPeFNIKuBHp+G2eLWzljRDHU9Pd42wbr2clsa8oNF35pVbQLYZyhGyAyif3iIqRgnrIxCiPSt7ej/DSVtko4PPVV7hY5Fbl3cQOn
           5nao7wief1kU3f0mU8vBvLwBRqHKVC9VLkoiG90+VLb9K2opo+aNJLdbRK23co2aXj1cgnuMF1VXEbDHG9uDf847U1rrC1OJet/1cROKaSaYw3wCyV+S8iic
+          oF29VzBazab19tRqWs2jVtOQt6WXoHmTb7D5JN1guzPacI3+na8AmuAU9/qDynrDAanZ2oxo4NI/7lnMTURzSICO0Tr+AdlYLQXYBhwMTY318PVIf6xWPtRc
+          gxHg4wSa9bdy9NOBaK7lrgIOxZyaIY0AunEaK1xRvaDceHFuYs2BG9IYuwdSQb8YkMc1rD7bpEmVQ5ktoKULRaf1PnkJsUzJSfo2ndLyA2fqRzV3xJGus5pC
+          cvfopFre+5UOWA1svkTMZZMACR0ghgLcaTgrnM7XRZxZ9Hli+wyuu4xyWSvX1A7SrTrFGitx9QjmKRxrpEGyylhTpyZ5M+VKxHcWcgUKaufrrWUbEoDY0P6f
+          HN+kFUHjTVXOFMYOVlTLUEGvj89x8Z1AXv3H9m+Pc94wtZfh/Zw/1hq5/jipKUqoxsOuflg/3ufG5e/Wj5OSQpN2wTmy+x180vqgubWTbqFd9QSur5XoiXfg
+          SG7lu1ecIREgkrAyJ8mKnecggMFFdlD1vaY7gNTulIyU6dKDkw91wzRZiAFsHCoW1ie6TV7+YvvFTn3HPhfQzns82S00m7v8bUfE9t+UoLHnRkVNr6py0u31
           08nAJNMzWhNFHDvqjHq+lS7m9y8SkXCukBfbuzerZXNFAlBqDvgzGqeQdlh8UFMYInYo5xfP9R+9deO3PiT8v+b8oPZSg56uXpy7gG2gqV+qjiZF2bRntsiI
           EQWuxKXyQQYMJr5Pbin07BCwAlzulg9YBUPIECxmTL2kfSbQMKfJk44iGwACtRtEd2DeoMSpSmm7qtaKekRW6/SEJ3Zv8mPCEInUmAgVyd9iKiaZdIiEgzRi
           4M0WDcORQW520KRKtmMwsjoZWj6zevszdjh9U7IGSBVNnKh7VKVNNl3trQj+AXj8f5P3siRHU221J7S6iZrVsu4/KfLpZgj/SZTXE4AjkyfTdXdZDcVm8A2f
@@ -296,7 +332,7 @@ jobs:
             throw 'Session duration must be an integer from 15 to 300.'
           }
           if ([string]::IsNullOrWhiteSpace($env:TS_KEY)) { throw 'Add TAILSCALE_AUTH_KEY to repository secrets.' }
-          if ($env:RD_PASSWORD.Length -lt 12 -or $env:RD_PASSWORD -match '[\\r\\n]') { throw 'Add RUSTDESK_PASSWORD: at least 12 characters, no line breaks.' }
+          if ($env:RD_PASSWORD.Length -lt 12 -or $env:RD_PASSWORD -match '[\r\n]') { throw 'Add RUSTDESK_PASSWORD: at least 12 characters, no line breaks.' }
           Get-ChildItem scripts,desktop -Filter *.ps1 -Recurse | ForEach-Object {
             $tokens = $null; $errors = $null
             [System.Management.Automation.Language.Parser]::ParseFile($_.FullName,[ref]$tokens,[ref]$errors) | Out-Null
@@ -304,14 +340,14 @@ jobs:
           }
       - name: Install desktop experience
         timeout-minutes: 8
-        run: .\\scripts\\Install-Desktop.ps1
+        run: .\scripts\Install-Desktop.ps1
       - name: Connect Tailscale and RustDesk
         timeout-minutes: 20
         env:
           TS_KEY: ${{ secrets.TAILSCALE_AUTH_KEY }}
           RD_PASSWORD: ${{ secrets.RUSTDESK_PASSWORD }}
           GH_TOKEN: ${{ github.token }}
-        run: .\\scripts\\Setup-Remote.ps1
+        run: .\scripts\Setup-Remote.ps1
       - name: Session - connect now
         env:
           MINUTES: ${{ inputs.session_minutes }}
@@ -330,7 +366,7 @@ jobs:
         if: always()
         run: |
           Stop-Service RustDesk -Force -ErrorAction SilentlyContinue
-          $ts = Join-Path $env:ProgramFiles 'Tailscale\\tailscale.exe'
+          $ts = Join-Path $env:ProgramFiles 'Tailscale\tailscale.exe'
           if (Test-Path $ts) { & $ts logout }
           Unregister-ScheduledTask -TaskName TechDecodeWelcome -Confirm:$false -ErrorAction SilentlyContinue
           Write-Host 'Session ended. The hosted runner and its files are temporary.'
