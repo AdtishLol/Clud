@@ -30,15 +30,22 @@ jobs:
           if(!$env:K -or $env:P.Length -lt 12){throw 'Add secrets TAILSCALE_AUTH_KEY and RUSTDESK_PASSWORD (12+ chars)'}
           $arm=(Get-CimInstance Win32_Processor).Architecture -eq 12
           Write-Host ((Get-CimInstance Win32_OperatingSystem).Caption+' arm64='+$arm)
+          if($env:K -notmatch '^tskey-auth-'){throw 'TAILSCALE_AUTH_KEY must start with tskey-auth- (an AUTH key, not API)'}
           $msi="$env:TEMP\ts.msi"
           iwr ("https://pkgs.tailscale.com/stable/tailscale-setup-latest-"+$(if($arm){'arm64'}else{'amd64'})+".msi") -OutFile $msi
           Start-Process msiexec "/i `"$msi`" /qn /norestart" -Wait
           $ts="$env:ProgramFiles\Tailscale\tailscale.exe"
           for($i=0;$i -lt 20 -and !(Test-Path $ts);$i++){sleep 3}
-          & $ts up "--authkey=$env:K" --accept-dns=false --hostname=cloudpc
-          if($LASTEXITCODE){throw 'Tailscale login failed (use an AUTH key)'}
-          for($i=0;$i -lt 20;$i++){$ip=(& $ts ip -4)|Select -First 1;if($ip -match '^100\.'){break};sleep 3}
-          if($ip -notmatch '^100\.'){throw 'No Tailscale IP'}
+          Set-Service Tailscale -StartupType Automatic -EA 0;Start-Service Tailscale -EA 0
+          sleep 8
+          $ip=$null
+          for($n=1;$n -le 3 -and !$ip;$n++){
+            Write-Host "Tailscale login attempt $n"
+            & $ts up "--authkey=$env:K" --accept-dns=false --unattended --reset --hostname=cloudpc 2>&1|Out-Host
+            for($i=0;$i -lt 15;$i++){$x=(& $ts ip -4 2>$null)|Select -First 1;if($x -match '^100\.'){$ip=$x;break};sleep 3}
+            if(!$ip){Restart-Service Tailscale -EA 0;sleep 8}
+          }
+          if(!$ip){& $ts status 2>&1|Out-Host;throw 'No Tailscale IP: key rejected, expired or already used. Make a NEW reusable auth key.'}
           $nm=((& $ts status --json|ConvertFrom-Json).Self.DNSName).TrimEnd('.')
           "IP=$ip" >> $env:GITHUB_ENV
           "NM=$nm" >> $env:GITHUB_ENV
