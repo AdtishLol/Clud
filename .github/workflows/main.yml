@@ -348,19 +348,15 @@ jobs:
           RD_PASSWORD: ${{ secrets.RUSTDESK_PASSWORD }}
           GH_TOKEN: ${{ github.token }}
         run: .\scripts\Setup-Remote.ps1
-              - name: Enable RDP user
+      - name: Enable RDP user
+        continue-on-error: true
         env:
           RD_PASSWORD: ${{ secrets.RUSTDESK_PASSWORD }}
         run: |
-          $sp=ConvertTo-SecureString $env:RD_PASSWORD -AsPlainText -Force
-          Set-LocalUser runneradmin -Password $sp
-          Enable-LocalUser runneradmin
-          if(!(Get-LocalUser cloud -EA 0)){New-LocalUser cloud -Password $sp -PasswordNeverExpires|Out-Null}
-          Add-LocalGroupMember Administrators cloud -EA 0
-          Add-LocalGroupMember 'Remote Desktop Users' cloud -EA 0
-          Set-ItemProperty 'HKLM:\System\CurrentControlSet\Control\Terminal Server' fDenyTSConnections 0
-          Start-Service TermService
-          New-NetFirewallRule -DisplayName RDPts -Direction Inbound -Action Allow -Protocol TCP -LocalPort 3389 -RemoteAddress 100.64.0.0/10 | Out-Null
+          $sp = ConvertTo-SecureString $env:RD_PASSWORD -AsPlainText -Force
+          try { Set-LocalUser runneradmin -Password $sp; Enable-LocalUser runneradmin; Write-Host 'runneradmin password set' } catch { Write-Host "Password not set: $_" }
+          try { Set-ItemProperty 'HKLM:\System\CurrentControlSet\Control\Terminal Server' fDenyTSConnections 0; Start-Service TermService; Write-Host 'RDP on' } catch { Write-Host "RDP not on: $_" }
+          try { New-NetFirewallRule -DisplayName RDPts -Direction Inbound -Action Allow -Protocol TCP -LocalPort 3389 -RemoteAddress 100.64.0.0/10 | Out-Null; Write-Host 'Firewall open' } catch { Write-Host "Firewall: $_" }
       - name: Session - connect now
         env:
           MINUTES: ${{ inputs.session_minutes }}
