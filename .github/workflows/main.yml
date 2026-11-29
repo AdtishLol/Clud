@@ -364,6 +364,9 @@ jobs:
           Write-Host 'TECH Decode Cloud PC'
           Write-Host "RustDesk direct address: $env:TAILSCALE_IP`:21118"
           Write-Host 'Use the password stored in RUSTDESK_PASSWORD.'
+          Write-Host "WINDOWS APP (RDP) PC: $env:TAILSCALE_IP"
+          Write-Host "WINDOWS APP (RDP) USER: $env:USERNAME"
+          Write-Host 'WINDOWS APP (RDP) PASSWORD: same as RUSTDESK_PASSWORD'
           Write-Host 'Open TECH Decode Launcher on the remote desktop.'
           $end = (Get-Date).AddMinutes([int]$env:MINUTES)
           while ((Get-Date) -lt $end) {
