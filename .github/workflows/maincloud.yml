@@ -6,12 +6,8 @@ on:
         description: Minutes (15-300)
         default: '120'
       os:
-        description: Windows version
-        type: choice
+        description: Runner (windows-11-arm, windows-2025 or your GPU runner name)
         default: windows-11-arm
-        options:
-          - windows-11-arm
-          - windows-2025
 jobs:
   pc:
     runs-on: ${{ inputs.os }}
@@ -20,6 +16,12 @@ jobs:
       run:
         shell: pwsh
     steps:
+      - name: Restore data
+        uses: actions/cache/restore@v4
+        with:
+          path: C:\Data
+          key: cloudpc-data-none
+          restore-keys: cloudpc-data-
       - name: Setup
         env:
           K: ${{ secrets.TAILSCALE_AUTH_KEY }}
@@ -83,6 +85,27 @@ jobs:
             if(L){$ok=$true}else{Stop-Service RustDesk -Force -EA 0;Get-Process rustdesk -EA 0|Stop-Process -Force}
           }
           if(!$ok){Write-Host 'RustDesk not listening (RDP may still work)'}
+      - name: Data
+        run: |
+          $d='C:\Data';New-Item $d -ItemType Directory -Force|Out-Null
+          $u=$env:USERPROFILE
+          foreach($n in 'Documents','Downloads','Desktop'){
+            $t="$d\$n";New-Item $t -ItemType Directory -Force|Out-Null
+            $l="$u\$n"
+            if((Test-Path $l) -and !(Get-Item $l -Force).LinkType){Get-ChildItem $l -Force -EA 0|Move-Item -Destination $t -Force -EA 0;Remove-Item $l -Recurse -Force -EA 0}
+            if(!(Test-Path $l)){New-Item -ItemType Junction -Path $l -Target $t|Out-Null}
+          }
+          $c="$env:LOCALAPPDATA\Google\Chrome";New-Item $c -ItemType Directory -Force|Out-Null
+          New-Item "$d\Chrome" -ItemType Directory -Force|Out-Null
+          if(!(Test-Path "$c\User Data")){New-Item -ItemType Junction -Path "$c\User Data" -Target "$d\Chrome"|Out-Null}
+          powercfg /setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c 2>$null
+          Set-MpPreference -DisableRealtimeMonitoring $true -EA 0
+          Get-AppxPackage -AllUsers *Copilot* -EA 0|Remove-AppxPackage -AllUsers -EA 0
+          $w='HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsCopilot'
+          New-Item $w -Force|Out-Null;Set-ItemProperty $w TurnOffWindowsCopilot 1 -Type DWord
+          Get-CimInstance Win32_VideoController|Select Name,AdapterRAM,DriverVersion|Format-List|Out-Host
+          if(Get-Command nvidia-smi -EA 0){nvidia-smi}else{Write-Host 'No NVIDIA GPU on this runner'}
+          Write-Host 'Data folder: C:\Data (Desktop, Documents, Downloads, Chrome are saved)'
       - name: Chrome
         continue-on-error: true
         run: |
@@ -103,6 +126,12 @@ jobs:
           Write-Host "RUSTDESK: $env:IP`:21118"
           $end=(Get-Date).AddMinutes([int]'${{ inputs.m }}')
           while((Get-Date) -lt $end){sleep 60}
+      - name: Save data
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: C:\Data
+          key: cloudpc-data-${{ github.run_id }}
       - name: Cleanup
         if: always()
         run: |
