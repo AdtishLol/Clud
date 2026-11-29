@@ -83,6 +83,18 @@ jobs:
             if(L){$ok=$true}else{Stop-Service RustDesk -Force -EA 0;Get-Process rustdesk -EA 0|Stop-Process -Force}
           }
           if(!$ok){Write-Host 'RustDesk not listening (RDP may still work)'}
+      - name: Chrome
+        continue-on-error: true
+        run: |
+          $arm=(Get-CimInstance Win32_Processor).Architecture -eq 12
+          $b='https://dl.google.com/chrome/install/googlechromestandaloneenterprise'
+          $f="$env:TEMP\c.msi"
+          try{iwr ($b+$(if($arm){'_arm64'}else{'64'})+'.msi') -OutFile $f}catch{iwr ($b+'64.msi') -OutFile $f}
+          Start-Process msiexec "/i `"$f`" /qn /norestart" -Wait
+          Write-Host ('Chrome installed: '+(Test-Path "$env:ProgramFiles\Google\Chrome\Application\chrome.exe"))
+          $v='HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\VisualEffects'
+          New-Item $v -Force|Out-Null;Set-ItemProperty $v VisualFXSetting 2 -Type DWord
+          Set-ItemProperty 'HKCU:\Control Panel\Desktop' Wallpaper '' -EA 0
       - name: Connect
         run: |
           Write-Host "TAILSCALE IP: $env:IP"
