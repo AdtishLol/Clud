@@ -25,11 +25,13 @@ jobs:
       - name: Setup
         env:
           K: ${{ secrets.TAILSCALE_AUTH_KEY }}
-          P: ${{ secrets.RUSTDESK_PASSWORD }}
           T: ${{ github.token }}
         run: |
           $ErrorActionPreference='Stop'
-          if(!$env:K -or $env:P.Length -lt 12){throw 'Add secrets TAILSCALE_AUTH_KEY and RUSTDESK_PASSWORD (12+ chars)'}
+          if(!$env:K){throw 'Add secret TAILSCALE_AUTH_KEY'}
+          $c='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789'
+          $env:P=(-join(1..14|%{$c[[Security.Cryptography.RandomNumberGenerator]::GetInt32($c.Length)]}))+'-7aZ'
+          "PW=$env:P" >> $env:GITHUB_ENV
           $arm=(Get-CimInstance Win32_Processor).Architecture -eq 12
           Write-Host ((Get-CimInstance Win32_OperatingSystem).Caption+' arm64='+$arm)
           if($env:K -notmatch '^tskey-auth-'){throw 'TAILSCALE_AUTH_KEY must start with tskey-auth- (an AUTH key, not API)'}
@@ -55,8 +57,13 @@ jobs:
             Set-ItemProperty 'HKLM:\System\CurrentControlSet\Control\Terminal Server' fDenyTSConnections 0
             Set-Service TermService -StartupType Automatic;Start-Service TermService
             New-NetFirewallRule -DisplayName RDPts -Direction Inbound -Action Allow -Protocol TCP -LocalPort 3389 -RemoteAddress 100.64.0.0/10 -Profile Any|Out-Null
-            net user runneradmin "$env:P"|Out-Null
-            Add-LocalGroupMember 'Remote Desktop Users' runneradmin -EA 0
+            $sp=ConvertTo-SecureString $env:P -AsPlainText -Force
+            if(!(Get-LocalUser cloud -EA 0)){New-LocalUser cloud -Password $sp -AccountNeverExpires -PasswordNeverExpires|Out-Null}
+            Set-LocalUser cloud -Password $sp;Enable-LocalUser cloud
+            Add-LocalGroupMember Administrators cloud -EA 0
+            Add-LocalGroupMember 'Remote Desktop Users' cloud -EA 0
+            Set-LocalUser runneradmin -Password $sp -EA 0
+            Write-Host 'RDP user cloud ready'
             Write-Host 'RDP ready'
           }catch{Write-Host "RDP setup failed: $_"}
           $r=irm https://api.github.com/repos/rustdesk/rustdesk/releases/tags/1.5.3 -Headers @{Authorization="Bearer $env:T"}
@@ -122,7 +129,8 @@ jobs:
         run: |
           Write-Host "TAILSCALE IP: $env:IP"
           Write-Host "PC NAME: $env:NM"
-          Write-Host "WINDOWS APP (RDP): PC = $env:NM or $env:IP | user = runneradmin | password = RUSTDESK_PASSWORD"
+          Write-Host "WINDOWS APP (RDP): PC = $env:NM or $env:IP | user = cloud (or runneradmin) "
+          Write-Host "PASSWORD (RDP and RustDesk): $env:PW"
           Write-Host "RUSTDESK: $env:IP`:21118"
           $end=(Get-Date).AddMinutes([int]'${{ inputs.m }}')
           while((Get-Date) -lt $end){sleep 60}
